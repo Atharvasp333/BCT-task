@@ -1,0 +1,15 @@
+{
+  "name": "ads-manager",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "smoke": "npm --prefix server run smoke",
+    "demo": "npm --prefix server run demo",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n server,client -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
+
